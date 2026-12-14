@@ -1,0 +1,4 @@
+# our own working notes: not in the source zip or the public repository
+# (tools/package.ps1, tools/public-repo.ps1)
+CLAUDE.md export-ignore
+docs/disk-image-records.md export-ignore

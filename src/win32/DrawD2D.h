@@ -1,0 +1,66 @@
+// ---------------------------------------------------------------------------
+//  M88 - PC88 emulator
+//  Copyright (C) cisc 1998, 1999.
+// ---------------------------------------------------------------------------
+//	Direct2D による画面描画
+// ---------------------------------------------------------------------------
+
+#pragma once
+
+// ---------------------------------------------------------------------------
+
+#include <d2d1.h>
+#include <d2d1helper.h>
+#include "windraw.h"
+
+class WinDrawD2D : public WinDrawSub
+{
+public:
+	WinDrawD2D();
+	~WinDrawD2D();
+
+	bool Init(HWND hwnd, uint w, uint h, GUID* g, int mag);
+	void SetViewRect(const RECT* r);	// M88gn
+	void SetFitStep(int mode) { m_fitstep = mode; }	// m88-custom: FullWindow
+	void SetHidden(bool hide) { m_hidden = hide; if (m_hCWnd) ::ShowWindow(m_hCWnd, hide ? SW_HIDE : SW_SHOWNA); }	// m88-custom: Power OFF
+	bool Resize(uint width, uint height);
+	bool Cleanup();
+	void SetPalette(PALETTEENTRY* pal, int index, int nentries);
+	void SetGUIMode(bool guimode);
+	void DrawScreen(const RECT& rect, bool refresh);
+	bool Lock(uint8** pimage, int* pbpl);
+	bool Unlock();
+
+private:
+	bool CreateD2D(uint w, uint h);
+
+	struct BI256		// BITMAPINFO
+	{
+		BITMAPINFOHEADER header;
+		RGBQUAD colors[256];
+	};
+
+	bool	MakeBitmap();
+
+	ID2D1Factory *m_D2DFact;
+	ID2D1HwndRenderTarget *m_RenderTarget;
+	ID2D1GdiInteropRenderTarget *m_GDIRT;
+
+	bool	m_UpdatePal;
+	HWND	m_hWnd;
+	HWND	m_hCWnd;
+	bool	m_hidden;		// m88-custom: SetHidden (Power OFF)
+	uint	m_width;
+	uint	m_height;
+	BYTE*	m_image; 	// 画像Bitmap
+	BI256	m_bmpinfo;
+	HBITMAP	m_hBitmap;
+	int		m_nBitmapW;
+	int		m_nBitmapH;
+	int		m_nMag;
+	bool	m_bFit;
+	int		m_fitstep;		// m88-custom: FullWindow 2/3 (FitStepScale)
+	RECT m_view;			// ドックモードで置く四角 (m_hasview のとき。M88gn)
+	bool m_hasview;		// 親のウィンドウいっぱいに、縦横比を保って拡大する (全画面)
+	int		bpl;
+};

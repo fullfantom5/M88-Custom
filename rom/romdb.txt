@@ -1,0 +1,87 @@
+# M88-Custom: known PC-8801 ROM dumps, for Extra -> BIOS (identify and import)
+# One line per dump, tab-separated: size, CRC32, SHA-1, the file name M88 reads it as, the models
+# (machine preset ids, comma-separated; VA = PC-88VA, PBIOS = cisc's pseudo BIOS; empty = not tied to one), and a note.
+# Only hashes are here, never ROM data. A romdb.txt next to M88.exe adds lines (a line with the
+# same SHA-1 replaces this one), so new dumps can be added without a rebuild.
+# All-in-one PC88.rom: N88 at 0, N80 0x16000-0x1BFFF then 0x8000-0x9FFF, N88_0-3 at 0xC000,
+# DISK at 0x14000 (2 KB, or 8 KB); its parts are matched one by one as well.
+# Sources: BIOSCheck2 (MAME-verified sets), the model folders of M88-Custom's bios, and a scan of
+# the user's collection (2026-12-11).
+
+32768	ffd68be0	3518193b8207bdebf22c1380c2db8c554baff329	N88.rom	8801	
+32768	f35169eb	ef1f067f819781d9fb2713836d195866f0f81501	N88.rom	mkII	
+32768	a0fc0473	3b31fc68fa7f47b21c1a1cb027b86b9e87afbfff	N88.rom	SR	
+32768	b9daf1aa	696a480232bcf8c827c7aeea8329db5c44420d2a	N88.rom	TR,FR	
+32768	69caa38e	3c64090237152ee77c76e04d6f36bad7297bea93	N88.rom	MR	
+32768	64c5d162	3e0aac76fb5d7edc99df26fa9f365fd991742a5d	N88.rom	FH,MH	
+32768	73573432	9b1346d44044eeea921c4cce69b5dc49dbc0b7e9	N88.rom	FA,MA	
+32768	ae1a6ebc	e53d628638f663099234e07837ffb1b0f86d480d	N88.rom	FE,MA2	
+32768	356d5719	5d9ba80d593a5119f52aae1ccd61a1457b4a89a1	N88.rom	FE2,MC	
+32768	57558df1	7d44f4dbdc0f8982582f5aa1255b8763023cea97	N88.rom		from an all-in-one PC88.ROM marked "probably MA or later"
+32768	cdcc7b08	700edbd53eb400daa0189c195f3d310bd56cc2dc	N88.rom	PBIOS	pseudo BIOS: a free stand-in, not NEC's
+32768	6c54528b	8761f905137d6dbf37d6267432694d15ca34118e	N88.rom	VA	PC-88VA, its PC-8801 mode
+8192	61984bab	d1ae642aed4f0584eeb81ff50180db694e5101d4	N88_0.rom	8801	
+8192	5eb7a8d0	95a70af83b0637a5a0f05e31fb0452bb2cb68055	N88_0.rom	mkII	
+8192	710a63ec	d239c26ad7ac5efac6e947b0e9549b1534aa970d	N88_0.rom	SR,TR,FR,MR	
+8192	a72697d7	5aedbc5916d67ef28767a2b942864765eea81bb8	N88_0.rom	FH,FA,MA,FE,MA2,FE2,MC,VA	
+8192	deb384fb	5f38cafa8aab16338038c82267800446fd082e79	N88_0.rom	MH	
+8192	9ccfac29	93eb647b98d41bf450ca813576d84137deb48d45	N88_0.rom		from an all-in-one PC88.ROM marked "probably MA or later"
+8192	c0bd2aa6	8528eef7946edf6501a6ccb1f416b60c64efac7c	N88_1.rom	SR	
+8192	e3e78a37	85ecd287fe72b56e54c8b01ea7492ca4a69a7470	N88_1.rom	TR,FR,MR	
+8192	7ad5d943	4ae4d37409ff99411a623da9f6a44192170a854e	N88_1.rom	FH,MH,FA,MA,FE,MA2,FE2,MC,VA	
+8192	af2b6efa	b7c8bcea219b77d9cc3ee0efafe343cc307425d1	N88_2.rom	SR	
+8192	98c3a7b2	fc4980762d3caa56964d0ae583424756f511d186	N88_2.rom	TR,FR	
+8192	11176e0b	f13f14f3d62df61498a23f7eb624e1a646caea45	N88_2.rom	MR	
+8192	6aee9a4e	e94278682ef9e9bbb82201f72c50382748dcea2a	N88_2.rom	FH,FA,MA	
+8192	6aa6b6d8	2a077ab444a4fd1470cafb06fd3a0f45420c39cc	N88_2.rom	MH	
+8192	1d6277b6	dd9c3e50169b75bb707ef648f20d352e6a8bcfe4	N88_2.rom	FE,MA2,FE2,MC	
+8192	dacd9b7c	dacaebd386258328931247b0c697a13a295a969b	N88_2.rom	VA	PC-88VA, its PC-8801 mode
+8192	7713c519	efce0b51cab9f0da6cf68507757f1245a2867a72	N88_3.rom	SR	
+8192	0ca08abd	a5a42d0b7caa84c3bc6e337c9f37874d82f9c14b	N88_3.rom	TR,FR,MR	
+8192	692cbcd8	af452aed79b072c4d17985830b7c5dca64d4b412	N88_3.rom	FH,MH,FA,MA,FE,MA2,FE2,MC,VA	
+32768	5cb8b584	063609dd518c124a4fc9ba35d1bae35771666a34	N80.rom	8801	
+32768	91d84b1a	d8a1abb0df75936b3fc9d226ccdb664a9070ffb1	N80.rom	mkII	
+32768	27e1857d	5b922ed9de07d2a729bdf1da7b57c50ddf08809a	N80.rom	SR,TR,FR	
+32768	f074b515	ebe9cf4cf57f1602c887f609a728267f8d953dce	N80.rom	MR	
+32768	8a2a1e17	06dae1db384aa29d81c5b6ed587877e7128fcb35	N80.rom	FH,MH,FA,MA,FE,MA2,FE2,MC	
+32768	461dec37	21989db30e0d385955135dda4f83967805bab6fa	N80.rom	VA	PC-88VA, its PC-8801 mode
+2048	2158d307	bb7103a0818850a039c67ff666a31ce49a8d516f	DISK.rom	8801,mkII,SR	
+2048	2163b304	80da2dee49d4307f00895a129a5cfeff00cf5321	DISK.rom	TR,FR,FH,FA,FE,FE2	
+8192	2447516b	1492116f15c426f9796dc2bb6fcccf2656c0ca75	DISK.rom	MR	
+8192	a222ecf0	79e9c0786a14142f7a83690bf41fb4f60c5c1004	DISK.rom	MH,MA,MA2,MC	
+2048	a95cf145	88569284cca38bd3fa00e08c6028eb17ce4d3088	DISK.rom	PBIOS	pseudo BIOS: a free stand-in, not NEC's
+8192	08962850	a9375aa480f85e1422a0e1385acb0ea170c5c2e0	DISK.rom	VA	PC-88VA FD subsystem ROM (vasubsys.rom), as DISK.rom
+131072	6178bd43	82e11a177af6a5091dd67f50a2f4bafda84d6556	KANJI1.rom	8801,mkII,SR,TR,FR,MR,FH,MH,FA,MA,FE,MA2,FE2,MC	
+131072	0f60c51f	1e27f77962e5ce8223955e0350f713073593aa5b	KANJI1.rom		differs from the usual KANJI1.rom in 5756 bytes (another revision or an edited font)
+131072	2928fbae	8dd92c82d374e9b684eb8ba1460c959807aed66c	KANJI1.rom	VA	PC-88VA, its PC-8801 mode
+131072	376eb677	bcf96584e2ba362218b813be51ea21573d1a2a78	KANJI2.rom	MR,FH,MH,FA,MA,FE,MA2,FE2,MC	
+131072	8e67a330	64a6463e24cee0a6e43322d8b89f43f8c282853a	KANJI2.rom		differs from the usual KANJI2.rom in 1692 bytes (another revision or an edited font)
+131072	dcf3b2bc	cb7ca21da9be4b080a56f3804b0ead4b205a1eac	KANJI2.rom	VA	PC-88VA, its PC-8801 mode
+2048	56653188	84b90f69671d4b72e8f219e1fe7cd667e976cf7f	FONT.rom	8801	
+6144	7a6edb47	425a896af83386c7bafac59f94211cdbb9cce18d	FONT.rom	SR	
+8192	369725d8	84039147e16f7caa9242aa82d0b9c51fead7dca7	FONT80SR.rom		
+524288	a6108f4d	3665db538598abb45d9dfe636423e6728a812b12	JISYO.rom	MA,VA	also the PC-88VA vadic_va2.rom
+524288	856459af	06241085fc1d62d4b2968ad9cdbdadc1e7d7990a	JISYO.rom	MA2	
+524288	bd6eb062	deef0cc2a9734ba891a6d6c022aa70ffc66f783e	JISYO.rom	MC	
+65536	5c230221	6394a8a23f44ea35fcfc3e974cf940bc8f84d62a	CDBIOS.rom	MC	
+32768	dcb71282	e8db5dc5eae11da14e48656d324874e59f2e3844	N80_2.rom		
+32768	03cce7b6	c12d34e42021110930fed45a8af98db52136f1fb	N80_2.rom		another N80_2.rom (named N80_2.mk2)
+40960	d99ef247	9bfa5009d703cd31caa734d932d2a847d74cbfa6	N80_3.rom		
+1056	04f60f50	eaacf5137c00cc14ceb125a8197434651b811f64	E1.rom		not a PC-8801 ROM: the DISKDRV add-on's, for N88-BASIC
+8192	27d8c5be	019b93be08eea83b6daabef4c066fc6234869d9d	E8.rom		not a PC-8801 ROM: the DISKDRV add-on's, for the PC-8001mkII modes
+512	9522ec6e	667a0a0a2c4897a6d7c89dee787a83d73863749f	HIRAFONT.rom		hiragana font patch; M88 does not read it
+114688	9c024358	33f2656d1043ff4108dde94214316c8e33b59e07	PC88.rom	SR	all-in-one: the mkII SR set
+114688	eb1d90ca	607db1d7affacaa4839d54c2c649602322b931bf	PC88.rom	FA	all-in-one: the FA set (2 KB DISK.rom)
+114688	f5f74ecc	146e2fbb654385dca257ba91febac5e7c9d8b0ec	PC88.rom	MC	all-in-one: the MC set
+114688	62e74a7c	872665ac99d8871cdf182856a4ecd46590afae2e	PC88.rom		all-in-one, "probably MA or later": its N88 and N88_0 are unknown elsewhere
+114688	1e469249	3944cb9b3d6da2678e1868791519506831430674	PC88.rom		all-in-one: the mkII FR set with the mkII MR DISK.rom
+288768	b146f28d	0a14c70c48dd4230bdd4c2f303a03ac8c1b75bb4	VA:font.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+524288	f913c605	5ba1f3578d0aaacdaf7194a80e6d520c81ae55fb	VA:vadic.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+327680	faf7c466	196b3d5b7407cb4f286ffe5c1e34ebb1f6905a8c	VA:vafont.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+327680	b40d34e4	a0227d1fbc2da5db4b46d8d2c7e7a9ac2d91379f	VA:vafont_va2.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+524288	8a853b00	1266ba969959ff25433ecc900a2caced26ef1a9e	VA:varom00.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+524288	98c9959a	bcaea28c58816602ca1e8290f534360f1ca03fe8	VA:varom00_va2.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+131072	154803cc	7e6591cd465cbb35d6d3446c5a83b46d30fafe95	VA:varom08.rom	VA	BIOSCheck2 lists it as the mkII SR kanji2.rom; it is the PC-88VA varom08.rom
+131072	eef6d4a0	47e5f89f8b0ce18ff8d5d7b7aef8ca0a2a8e3345	VA:varom08_va2.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+131072	0783b16a	54536dc03238b4668c8bb76337efade001ec7826	VA:varom1.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA
+131072	7e767f00	dd4f4521bfbb068f15ab3bcdb8d47c7d82b9d1d4	VA:varom1_va2.rom	VA	PC-88VA ROM: M88 doesn't emulate the VA

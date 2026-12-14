@@ -1,0 +1,187 @@
+# M88-Custom FAQ (English). Shown by Extra -> FAQ.
+# A copy of this file in a "lang" folder next to M88.exe is used instead of the built-in one.
+#
+# Format:
+#   ## Topic          starts a group of questions
+#   Q: text           a question
+#   A: text           its answer; the lines after it, up to the next question, belong to it too
+#   # text            a comment, not shown
+#   Lines before the first ## are the preface, shown above the questions.
+# Menu paths are written Menu -> Item.
+
+M88-Custom is a PC-8801 emulator built on M88, made to take the fuss out of running your software. Open games straight from zip and 7z files, play CD-ROM games from disc images, swap disks with a click, and let the panes in the Extra menu show you what's in the drives, what's playing and what the machine is doing.
+It's also non-destructive. A zip or 7z file is never written to: its disks run from working copies in the Saves folder, where your saves are kept. CD-ROM images are only ever read. (A plain .d88 file you open directly is the one exception: see "Does M88-Custom change my .d88 files?")
+
+## BIOS files
+
+Q: Where do I put my BIOS files?
+A: In the bios folder next to M88.exe. Each machine preset has its own folder there (bios\FH, bios\MA, bios\SR...), and a preset reads its own folder first.
+Files put straight into bios are shared: every preset uses them for whatever its own folder lacks.
+The easiest way is Extra -> Find BIOS Files..., which finds your files and copies each into the right folder.
+
+Q: Why does M88-Custom start with the power off?
+A: It can't find the BIOS files the chosen machine needs. Click the screen, or use Extra -> Find BIOS Files..., to put them in place. The machine starts once they're there.
+
+Q: I have BIOS files but don't know which machine they're from.
+A: Extra -> Find BIOS Files... recognises them by their contents, not their names. Point it at your folders (zip and 7z files too) and it shows which machine each file belongs to.
+It only copies from those folders. Your original files there are never moved or changed.
+If there are BIOS files next to M88.exe itself, it first offers to move them into the right folders. It lists where each one goes, and never overwrites a file.
+
+Q: What are E1.rom and E8.rom?
+A: They aren't NEC's BIOS files. They belong to the DISKDRV add-on (Diskdrv.m88), so M88-Custom keeps them in the addons folder and uses them only while that add-on is switched on. No game needs them.
+
+Q: What is the PBIOS (Pseudo BIOS) machine?
+A: A substitute BIOS written by cisc, the author of M88, not NEC's. If you have its files, put them in bios\PBIOS, then choose Control -> Machine -> PBIOS.
+It has no real BASIC, so any game that uses the BASIC stops or doesn't start. If you have the real BIOS files, use those instead.
+
+Q: Can I use the folder or M88.ini of my old M88 (M88, M88 kai, M88gn...)?
+A: Please don't. M88-Custom keeps its files differently, and sharing M88.ini or snapshots with another M88 version can mix up the settings of both. Give M88-Custom its own folder, and keep backups of your disk images and saves.
+BIOS files from an old M88 folder are fine: Find BIOS Files sorts them for you.
+
+## Disks and saves
+
+Q: Does M88-Custom change my .d88 files?
+A: Yes, when you open a plain disk image (.d88 or .fdx) directly. It's used like the real disk: whatever the game saves, and any disk you format, is written straight into that file, as on any emulator. A game can also spoil a disk by mistake, just as on the real machine.
+So keep your originals safe and play from a copy. Or put the disk image in a zip or 7z file and open that instead: M88-Custom then plays from a copy in the Saves folder, and the zip or 7z file is never changed.
+
+Q: I opened a game from a zip or 7z file. Where do my saves go?
+A: The zip or 7z file itself is never changed. M88-Custom copies its disks to a folder under Saves next to M88.exe and runs the game from those copies, so your saves are kept there.
+When you open the same zip again, even renamed or moved, it finds that folder and your saves.
+
+Q: Where are my snapshots?
+A: In the Snapshots folder next to M88.exe, named after the game. A game from a zip or 7z file keeps its snapshots with its saves, in its folder under Saves.
+Tools -> Save snapshot (Alt+F10) and Load snapshot (Alt+F1).
+
+Q: The game says the disk is write-protected, or my saves don't stick.
+A: Many disk images are marked write-protected by mistake. Untick Disk -> Drive 1 (or Drive 2) -> Write-protect, or click the WP tag in Extra -> Disk drives, then save again. It works like the tab on a real floppy disk. When a save is refused because of it, M88 says so in a yellow notice on the screen.
+For a disk from a zip or 7z file, only M88-Custom's copy in the Saves folder changes; the zip or 7z file stays as it is. For a .d88 file opened directly, the file itself changes.
+If the .d88 file is read-only in Windows, clear that in the file's Properties first, then put the disk in again.
+
+Q: What's the difference between Eject and No disk?
+A: Eject takes the disk image out and closes the file, so other programs can use it again.
+No disk leaves the drive empty but keeps the image ready in the drive's menu. Use it when a game asks you to take the disk out.
+
+Q: What does Disk -> Take a disk from the other drive do?
+A: Many games ask for DISK 2 in drive 1 at some point, while it's still in drive 2. With this on (the default), putting a disk in one drive takes it out of the other drive for you, and that drive is left empty. Anything the game wrote to the disk is saved first.
+With it off, M88-Custom leaves the drive empty instead, and you have to take the disk out of the other drive yourself first.
+
+Q: Extra -> Game info shows the wrong game, wrong details, or nothing at all.
+A: Game info looks up the disk in drive 1 in the game database (gamedb.json, next to M88.exe). The database is still being built: many games are missing, and some details may be wrong or incomplete. It will be updated in later versions, so please don't rely on it yet.
+Disk -> Game settings on load also uses it, so a setting it chooses may not suit every game.
+
+Q: The game doesn't notice that I changed the disk.
+A: Some games wait until the drive is empty before they look for the next disk. M88-Custom leaves the drive empty for half a second at each change, so they notice. Check that Swap delay is ticked on the CPU page of Tools -> Configure. It's on by default.
+If the game still doesn't notice, choose Eject or No disk, wait a moment, then put in the next disk.
+
+Q: Loading is slow. Can I make it faster?
+A: Disks load at about the real machine's speed. For a long load, Control -> Speed -> Burst or Full speed is the safest way to hurry it: the game itself notices no difference.
+Or untick FDD wait on the CPU page of Tools -> Configure: disks then load almost at once. A few games depend on the drive's timing, so tick it again if a game stops while loading.
+
+Q: What do the disk options on the CPU page (Tools -> Configure) do?
+A: They set how closely the disk drive follows a real one:
+- FDD wait: the drive takes the time a real one takes. Rotation and Overrun only work with it on.
+- Rotation: also waits for the disk to turn until the right part comes round, as a real drive does. It's off by default, and loading takes a little longer with it on. Try it if a game stops or behaves oddly while loading.
+- Overrun: a disk read fails when the game is too slow to take the data, as on the real machine. On by default.
+- Swap delay: leaves the drive empty for half a second when you change disks, so the game notices. On by default.
+
+Q: Can I see and swap disks without opening the menus?
+A: Yes: Extra -> Disk drives shows both drives, and every disk of the image or zip, so one click puts a disk in a drive. You can also drop a disk image on a drive there.
+
+## CD-ROM
+
+Q: How do I play PC-8801 CD-ROM games?
+A: CD-ROM games need the PC-8801MC. You need:
+- the MC preset (Control -> Machine -> MC) with the MC's CDBIOS.rom (Find BIOS Files puts it in bios\MC),
+- N88-V2(CD) mode (Control menu),
+- the cdif.m88 add-on that comes with M88-Custom, next to M88.exe.
+Then choose the disc image with CD-ROM -> Open image..., or drop it on the window, and reset (F12): the game starts from the CD.
+
+Q: Which disc images can I use?
+A: A .cue sheet with its .bin files, a CloneCD .ccd with its .img, or an .iso. Choosing or dropping the .bin or .img works too when a .cue or .ccd of the same name is next to it. The disc image is only read, never changed.
+
+Q: Can I use the cdif.m88 from the original M88?
+A: No: keep the one that comes with M88-Custom. The original cdif.m88 only works with a real CD drive in your PC and plays the CD music through that drive. M88-Custom's is rebuilt to read disc images instead, and it plays the CD music through M88-Custom's own sound. So the music has its own CD fader in Extra -> Volume mixer, stays in time with the game, and snapshots keep the disc and the music's position.
+
+Q: CD-ROM games load slowly.
+A: CD-ROM -> Drive wait (1x speed) makes loading take as long as on a real single-speed CD drive. Untick it for instant loading. A few games may expect the real drive's timing.
+
+## Sound
+
+Q: The music has no drums.
+A: The Sound Board II's drum sounds need sample files. Put the six 2608_*.wav files in the SBIIwav folder next to M88.exe, then restart M88-Custom.
+
+Q: How do I get the floppy drive sounds?
+A: Put headup.wav, headdown.wav and seek.wav in the fddsound folder next to M88.exe, and tick Use external drive sounds when present on the Other page of Tools -> Configure. Without them, M88-Custom plays its own built-in drive sounds. Disk -> Disk sound volume sets how loud they are.
+
+Q: Which floppy drive sound files should I use?
+A: This set is recommended (size, CRC32, SHA-1):
+headdown.wav  31,164 bytes  AE1EBF85  37490603A4565FCAA7F852BF4BF18D435DC1F8E6
+headup.wav  33,120 bytes  FD75D6EF  484A50576B09AC00EB9C2B678343967C5F52A6F2
+seek.wav  14,002 bytes  F5321698  B040FEEE0AC6A7855733F0343D2D6FF12D6F5862
+Some copies of this set have headup.wav and seek.wav swapped. If your headup.wav matches the seek.wav line above, and your seek.wav matches the headup.wav line, swap the two names back.
+Other drive sound files are not recommended. The versions we checked were recorded badly: the sound never settles at silence, it starts and ends partway through a sound, and some of it is clipped (distorted at the loudest points). Every time a sound starts or stops, it makes a click, so disk loading crackles. M88-Custom smooths these edges, but a clean recording still sounds better.
+
+## Add-ons
+
+Q: How do I install an add-on (.m88 file)?
+A: Put it in the addons folder next to M88.exe, with any files it needs, and switch it on in Extra -> Add-ons.... It loads the next time M88-Custom starts.
+Add-ons next to M88.exe load too, without being switched on.
+
+Q: An add-on doesn't work.
+A: Extra -> Add-ons... lists every add-on and says why one didn't load, for example a missing file it needs. Check that it's switched on there, and restart M88-Custom after switching it on.
+
+Q: Why is one of the JAST SOUND add-ons greyed out?
+A: jastsnd.m88 and JS.m88 are the same sound hardware, so with both on you would hear everything twice. Only one can be on at a time: switch it off to choose the other. jastsnd.m88 is the recommended one.
+
+## Screen
+
+Q: How do I use the CRT shaders?
+A: Put the 32-bit librashader.dll next to M88.exe, then add .slangp shader presets on the Shader page of Tools -> Configure. Choose one in Screen -> Display panel, or step through them with Alt+F9.
+Shaders need the Direct3D 11 display.
+
+Q: How do I go full screen?
+A: Alt+Enter, or Screen -> Full screen. Screen -> Full screen scaling sets how large the picture is.
+
+Q: How do I take a screenshot, and where does it go?
+A: Press Alt+F2, or choose Tools -> Screenshot -> Take a screenshot. The picture is saved as a PNG file in the Screenshots folder next to M88.exe, named after the date and time, and a yellow notice says so. Tools -> Screenshot -> Open the screenshots folder opens it.
+It's always the PC-8801's own 640x400 picture, whatever the window's size, shader or brightness.
+Shutter sound in the same menu turns the sound off or on. To choose the name and folder each time, untick Name screenshot files automatically on the Other page of Tools -> Configure.
+
+Q: How do I stop the window from changing size?
+A: Screen -> Window scale -> Lock size. The x1 to x4 items still change the size while it's locked.
+
+Q: Can I keep different window arrangements and switch between them?
+A: Yes. Arrange the windows as you like, then choose Extra -> Layouts -> Save layout... and give it a name. It's then listed in Extra -> Layouts.
+A layout holds both Workspace windows, the panes, the windows open on their own and where the main window is. Play, Sound, Debug and PC-8801 screen only are ready-made.
+Back to the previous one brings back what you had before switching.
+Each layout is a file in the Layouts folder next to M88.exe. To share one, copy the file into the other M88-Custom's Layouts folder.
+
+## Other
+
+Q: Where is the Debug menu?
+A: It's hidden by default. To show it, tick Use the debugger on the Other page of Tools -> Configure.
+
+Q: How do I switch between English and Japanese?
+A: Extra -> Language / 言語. Auto follows your Windows language. It changes at once, without a restart.
+
+Q: The game runs too fast or too slow.
+A: Control -> Speed -> Normal runs at the real machine's speed. Burst and Full speed are for fast-forwarding.
+Some older games are made for 4 MHz: if one runs too fast even at Normal, try Control -> 4MHz.
+
+Q: In N80SR mode, one key press types the same letter two or three times.
+A: The machine is set to 8 MHz. Choose Control -> 4MHz.
+N80SR is the PC-8001mkII SR's mode, and that machine ran at 4 MHz. Its BASIC times the delay before a held key repeats by the speed of the CPU, so at 8 MHz the repeat starts in about half the time, and an ordinary key press is long enough to set it off. It comes from the machine's own BASIC, so other emulators do the same.
+Choosing N80 or N80SR mode in the Control menu therefore sets 4 MHz, and going back to a PC-8801 mode puts your own clock back. You can still choose 8MHz afterwards, for example to run a BASIC program faster.
+
+Q: A game works in another M88 but not here, or its speed is a little different.
+A: M88-Custom follows the real machine more closely than other versions of M88, mostly in how long memory and the disk drive take. A few games or disk images may depend on the old way. On the CPU page of Tools -> Configure, try these one at a time:
+- tick M88 timing: the memory timing of the original M88,
+- untick Overrun: disk reads no longer fail when the game is too slow to take the data.
+Put them back afterwards (the Defaults button does it): most games are best with the defaults.
+
+Q: Which key is the PC-8801's GRPH key?
+A: Alt, once you tick Keys don't open menus on the Other page of Tools -> Configure. Without it, Alt opens M88-Custom's menus and the PC-8801 never sees it.
+You can also click it: GRPH in Extra -> Quick buttons stays down until you click it again, so you can type the other key on your keyboard. Input -> Software keyboard has a GRPH key too. Turning on the PC-8801 mouse turns the Alt setting off, because Alt then frees the mouse cursor.
+
+Q: How do I see every keyboard shortcut?
+A: Extra -> Shortcuts lists them all, following your current settings.

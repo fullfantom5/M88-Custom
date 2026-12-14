@@ -1,0 +1,680 @@
+# M88-Custom: Japanese UI text
+#
+# One line per text:  English = 日本語
+# The English must match the program's text exactly, including the & of a menu mnemonic.
+# A menu shortcut after a tab (\t) is kept by itself, so it isn't needed here.
+# Escapes: \t tab, \n new line, \r return. Lines starting with # are comments.
+# A "context|English" line is for a place where the usual Japanese doesn't fit (the code asks for it).
+# The line splits at its last " = ", so the English may contain one but the Japanese must not.
+# %1 %2 %3 (or %s %d in a few messages) are filled in by M88: keep them, in the same order for %s / %d.
+#
+# This file is built into M88.exe. A lang\ja.txt next to M88.exe adds lines or replaces them,
+# so wording can be tried without rebuilding.
+
+# ---------------------------------------------------------------------------
+# Main menu bar
+&Control = 制御(&C)
+&Disk = ディスク(&D)
+Ta&pe = テープ(&P)
+&Speed = 速度(&S)
+&Screen = 画面(&S)
+&Input = 入力(&I)
+&Window = ウィンドウ(&W)
+&Tools = ツール(&T)
+D&ebug = デバッグ(&E)
+E&xtra = 拡張(&X)
+&Help = ヘルプ(&H)
+
+# ---------------------------------------------------------------------------
+# Control
+&Reset = リセット(&R)
+&Power cycle (hard reset) = 電源再投入 (ハードリセット)(&P)
+Power o&ff = 電源オフ(&F)
+&Pause = 一時停止(&P)
+Pause = 一時停止
+Mac&hine = 機種(&H)
+N88-V&1(S) mode = N88-V1(S) モード(&1)
+N88-V1(&H) mode = N88-V1(H) モード(&H)
+N88-V&2 mode = N88-V2 モード(&2)
+N88-V2(C&D) mode = N88-V2(CD) モード(&D)
+N8&0 mode = N80 モード(&0)
+N&80SR mode = N80SR モード(&8)
+&N mode = N モード(&N)
+&4 / 8 MHz = 4 / 8 MHz(&4)
+A&dd-ons... = アドオン...(&D)
+&Configure... = 設定...(&C)
+&Load snapshot = スナップショット読み込み(&L)
+&Save snapshot = スナップショット保存(&S)
+Load &memory image (.n80)... = メモリイメージ読み込み (.n80)...(&M)
+Clear &history = 履歴を消去(&H)
+Clear file &history = ファイル履歴を消去(&H)
+E&xit = 終了(&X)
+
+# ---------------------------------------------------------------------------
+# Disk
+Drive &1... = ドライブ&1...
+Drive &2... = ドライブ&2...
+Drive &1 = ドライブ&1
+Drive &2 = ドライブ&2
+In drive &1... = ドライブ&1に...
+In drive &2... = ドライブ&2に...
+&Open image... = イメージを開く...(&O)
+&Change disk image... = ディスクイメージ変更...(&C)
+&Eject = 取り出し(&E)
+Eject &all = すべて取り出し(&A)
+&New disk image = 新規ディスクイメージ(&N)
+&Without inserting... = 作成のみ...(&W)
+&Take a disk from the other drive = もう一方のドライブからディスクを移す(&T)
+(No recent images) = (最近のイメージなし)
+&Game info = ゲーム情報(&G)
+Game settings on &load = 読み込み時にゲーム設定(&L)
+Save Settings per &Disk/Tape = ディスク/テープごとに設定を保存(&D)
+Disk sound &volume = ディスク音量(&V)
+Drive &wait (1x speed) = ドライブウェイト (等速)(&W)
+
+# ---------------------------------------------------------------------------
+# Tape
+P&lay = 再生(&L)
+Play = 再生
+&Record = 録音(&R)
+&Record... = 録音...(&R)
+&STOP = 停止(&S)
+Re&wind = 巻き戻し(&W)
+Tape &speed = テープ速度(&S)
+Tape sound &volume = テープ音量(&V)
+Tape w&indow = テープウィンドウ(&I)
+&Next gap = 次の無音部(&N)
+&Previous gap = 前の無音部(&P)
+
+# ---------------------------------------------------------------------------
+# Speed
+&100% = 100%(&1)
+&100% / 400% speed = 100% / 400% 速度(&1)
+&Full speed (no wait) = 最高速 (ノーウェイト)(&F)
+&Burst (fast-forward) = バースト (早送り)(&B)
+&Burst mode = バーストモード(&B)
+&Auto (follow CPU) = 自動 (CPU に従う)(&A)
+
+# ---------------------------------------------------------------------------
+# Screen and window
+&Full screen = フルスクリーン(&F)
+Full screen &scaling = フルスクリーン時の拡大(&S)
+Window s&cale = ウィンドウ倍率(&C)
+&Free (resize window) = 自由 (ウィンドウサイズ変更)(&F)
+&Largest that fits = 収まる最大(&L)
+&Lock size = サイズ固定(&L)
+In &whole steps = 整数倍(&W)
+In &0.5x steps = 0.5 倍刻み(&0)
+Screen se&ttings... = 画面設定...(&T)
+Screensho&t = スクリーンショット(&T)
+&Take a screenshot = スクリーンショットを撮る(&T)
+Shutter &sound = シャッター音(&S)
+Open the screenshots &folder = スクリーンショットのフォルダーを開く(&F)
+Save screenshot = スクリーンショットの保存
+Screenshot saved\n%1 = スクリーンショットを保存しました\n%1
+The screenshot couldn't be taken. = スクリーンショットを撮れませんでした。
+The screenshot couldn't be saved. Is the disk full, or the folder read-only?\n%1 = スクリーンショットを保存できませんでした。ディスクの空き容量と、フォルダーに書き込めるかを確認してください。\n%1
+The power is off, so there's no picture to save. = 電源が入っていないため、保存する画面がありません。
+Controller %d is ready = コントローラー%dを使用できます
+Joystick %d is ready = ジョイスティック%dを使用できます
+No controller or joystick found = コントローラーとジョイスティックが見つかりません
+Always on &top = 常に手前に表示(&T)
+&Hide menu bar = メニューバーを隠す(&H)
+Show &menu = メニューを表示(&M)
+S&how status = ステータスを表示(&H)
+&Maximize button: full screen = 最大化ボタンでフルスクリーン(&M)
+Disable screen sa&ver = スクリーンセーバーを無効(&V)
+In &window = ウィンドウ時(&W)
+In &full screen = フルスクリーン時(&F)
+&Theme = テーマ(&T)
+&Windows default = Windows標準(&W)
+&Dark = ダーク(&D)
+&Beige = ベージュ(&B)
+&Crimson = クリムゾン(&C)
+&Forest = フォレスト(&F)
+&Ocean = オーシャン(&O)
+&Violet = バイオレット(&V)
+&Custom = カスタム(&C)
+Custom = カスタム
+no ROMs = ROM なし
+shared = 共通
+unknown BASIC = 不明な BASIC
+ROMs: %1 = ROM: %1
+BASIC of %1 = %1 の BASIC
+missing: %1 = 不足: %1
+M88 can't start with this machine's ROMs: N88-BASIC or a text font (KANJI1.rom or FONT.rom) isn't there, in its folder or the shared bios folder.\n\nExtra -> Find BIOS Files finds the ROMs in your files and copies them where M88 reads them. = この機種のBIOSではM88-Customを起動できません: N88-BASICもしくは文字フォント(KANJI1.romかFONT.rom)が、機種毎のフォルダーにも共通のbiosフォルダーにもありません。\n\n[拡張] → [BIOSファイルを探す]で、手持ちのファイルからBIOSを探して M88 が読む場所にコピーできます。
+Pane fo&nt... = ペインのフォント...(&N)
+Pane font si&ze = ペインのフォントサイズ(&Z)
+
+# ---------------------------------------------------------------------------
+# Input
+&Use the mouse = マウスを使う(&U)
+PC-8801 &mouse = PC-8801 マウス(&M)
+As a &joystick = ジョイスティックとして(&J)
+&Mouse on/off (Shift: joystick) = マウス オン/オフ (Shift: ジョイスティック)(&M)
+Joystick &sensitivity = ジョイスティック感度(&S)
+&1 (most sensitive) = 1 (最も敏感)(&1)
+1&0 (least sensitive) = 10 (最も鈍感)(&0)
+&Alt frees the cursor = Alt でカーソルを解放(&A)
+&Free cursor = カーソル解放(&F)
+Soft&ware keyboard = ソフトウェアキーボード(&W)
+Roma&ji input = ローマ字入力(&J)
+Chan&ge key (keycode.cfg) = キー変更 (keycode.cfg)(&G)
+&Caps lock = Caps ロック(&C)
+Caps&Lock = CapsLock(&L)
+Kana &lock = カナ ロック(&L)
+&Apps key = アプリケーションキー(&A)
+F11 &key = F11 キー(&K)
+F12 ke&y = F12 キー(&Y)
+Keypad &, = テンキー ,(&,)
+Keypad &= = テンキー =(&=)
+M&ute sound = 消音(&U)
+
+# ---------------------------------------------------------------------------
+# Window: panes and the workspace
+&Workspace window = ワークスペース１(&W)
+Workspace window &2 = ワークスペース２(&2)
+La&youts = レイアウト(&Y)
+&Play = プレイ用(&P)
+S&ound = サウンド用(&O)
+&Debug = デバッグ用(&D)
+PC-8801 screen o&nly = PC-8801の画面のみ(&N)
+&Back to the previous one = ひとつ前に戻す(&B)
+&Save layout... = レイアウトを保存...(&S)
+D&elete layout = レイアウトを削除(&E)
+Open the layouts &folder = レイアウトのフォルダーを開く(&F)
+Save layout = レイアウトを保存
+Delete layout = レイアウトを削除
+&Name of this window layout: = このレイアウトの名前(&N):
+Save = 保存
+There's a layout with that name. Replace it? = 同じ名前のレイアウトがあります。上書きしますか？
+That name can't be used. It can't have \\ / : * ? " < > | in it, or start with _ or a dot. = この名前は使用できません。\\ / : * ? " < > | を含む名前と、_ またはピリオドで始まる名前は使用できません。
+Delete this layout? It goes to the Recycle Bin. = このレイアウトを削除しますか？ ごみ箱に移動します。
+The layout couldn't be saved. = レイアウトを保存できませんでした。
+This layout couldn't be read. = このレイアウトを読み込めませんでした。
+Layouts = レイアウト
+Dock &panes = ペインをドッキング(&P)
+Dock into &Main window = メインウィンドウにドッキング(&M)
+Dock into &Workspace window (last used) = ワークスペースにドッキング (前回)(&W)
+S&nap windows = ウィンドウを吸着(&N)
+Move snapped windows &with M88 = 吸着したウィンドウを M88 と一緒に移動(&W)
+Disk d&rives = ディスクドライブ(&R)
+Disk &browser = ディスクブラウザ(&B)
+&Overview = 概要(&O)
+&Sound meter = サウンドメーター(&S)
+&Volume mixer = ボリュームミキサー(&V)
+&Memory && CPU = メモリと CPU(&M)
+Quic&k buttons = クイックボタン(&K)
+&Display panel = 表示パネル(&D)
+
+# ---------------------------------------------------------------------------
+# Tools and Extra
+&API server... = API サーバー...(&A)
+S&hortcuts = ショートカット(&H)
+&Auto (Windows setting) = 自動 (Windowsの設定)(&A)
+&English = English(&E)
+&About = バージョン情報(&A)
+
+# ---------------------------------------------------------------------------
+# More menu items (Tape, popups made by code)
+&Open... = 開く...(&O)
+N&ew... = 新規...(&E)
+S&ave = 保存(&A)
+Save &As... = 名前を付けて保存...(&A)
+&Undo edit = 編集を元に戻す(&U)
+&Clear file history = ファイル履歴を消去(&C)
+(no history) = (履歴なし)
+&0 Open... = &0 開く...
+&N No disk = &N ディスクなし
+&X Eject = &X 取り出し
+&W Write-protect = &W 書き込み禁止
+This changes the write-protect flag in the disk image file itself (%1).\n\nA disk image opened directly is used as the real disk: games save into it too. If you want the original unchanged, keep a copy of it, or open it from a zip or 7z file (M88-Custom then works on a copy).\n\nChange it? (This message is shown once.) = ディスクイメージのファイル(%1)そのものの書き込み禁止フラグを変更します。\n\n直接開いたディスクイメージは実際のディスクとして使われ、ゲームのセーブもそこに書き込まれます。元のままにしておきたい場合は、コピーを取っておくか、zip/7zファイルから開いてください(M88-Customはコピーで動作します)。\n\n変更しますか?(このメッセージは一度だけ表示されます)
+The disk image file is read-only (in Windows, or it was opened read-only), so its write-protect flag can't be changed.\n\nTo change it, clear the file's read-only setting in Windows (its Properties), then put the disk in again. = ディスクイメージのファイルが読み取り専用(Windowsの設定、または読み取り専用で開いた)のため、書き込み禁止フラグを変更できません。\n\n変更するには、Windowsでファイルの読み取り専用を解除して(プロパティ)、ディスクを入れ直してください。
+Drive %1: the disk is write-protected, so this save isn't written.\nTo save, turn off Disk -> Drive %1 -> Write-protect. = ドライブ%1は書き込み禁止のため、セーブできません。\n[ディスク] → [ドライブ%1] → [書き込み禁止]をオフにしてください。
+&0 Change disk = &0 ディスク変更
+Open which tape? = どのテープを開きますか?
+&Language / 言語 = 言語 / &Language
+
+# ---------------------------------------------------------------------------
+# Disk drives pane
+Disk drives = ディスクドライブ
+No disk = ディスクなし
+button|No disk = なし
+Empty = 空
+Click to open a disk image = クリックしてディスクイメージを開く
+Open... = 開く...
+Eject = 取り出し
+History = 履歴
+The disks of the image in the drives show here = ドライブに入っているイメージのディスクがここに出ます
+
+# ---------------------------------------------------------------------------
+# Disk browser pane
+Disk browser = ディスクブラウザ
+(empty) = (空)
+Change… = 変更…
+No folder chosen: click to choose one = フォルダーが選ばれていません: クリックして選んでください
+Newest first = 新しい順
+By name = 名前順
+Type to filter (Japanese input works too) = 入力して絞り込み (日本語入力も使えます)
+Reading the folder… = フォルダーを読み込み中…
+The folder can't be read (moved, or a drive that isn't there?) = フォルダーを読めません (移動したか、ドライブがありませんか?)
+%1 disk image = ディスクイメージ %1 個
+%1 disk images = ディスクイメージ %1 個
+%1 of %2 disk images = ディスクイメージ %2 個中 %1 個
+Choose the folder with your disk images (.d88, .fdx, .zip, .7z) = ディスクイメージ (.d88, .fdx, .zip, .7z) のあるフォルダーを選んでください
+No disk images in this folder = このフォルダーにはディスクイメージがありません
+No names match the filter = 絞り込みに合う名前がありません
+Double-click or Enter: insert (asks first)   ·   Right click: more   ·   Type to filter, Esc clears = ダブルクリックか Enter: 入れる (先に確認)   ·   右クリック: その他   ·   入力で絞り込み、Esc で消去
+Double-click or Enter: insert and reset   ·   Right click: more   ·   Type to filter, Esc clears = ダブルクリックか Enter: 入れてリセット   ·   右クリック: その他   ·   入力で絞り込み、Esc で消去
+A drive is working: nothing goes in until its lamp is off = ドライブが動作中です: ランプが消えるまで入れられません
+Insert and &reset = 入れてリセット(&R)
+Insert in drive &1 (no reset) = ドライブ 1 に入れる (リセットなし)(&1)
+Insert in drive &2 (no reset) = ドライブ 2 に入れる (リセットなし)(&2)
+Show in &Explorer = エクスプローラーで表示(&E)
+Change &folder... = フォルダーを変更...(&F)
+Re&fresh = 最新の情報に更新(&F)
+Sort by &name = 名前順(&N)
+Sort by &date (newest first) = 日付順 (新しい順)(&D)
+&Ask before inserting = 入れる前に確認する(&A)
+Drive &1 only, no reset = ドライブ&1だけ、リセットなし
+Drive &2 only, no reset = ドライブ&2だけ、リセットなし
+&Don't ask again (always insert and reset) = 次回から確認しない (常に入れてリセット)(&D)
+Cancel = キャンセル
+Put “%1” in the drives?\n\nDrive 1:  %2\nDrive 2:  %3\n\nA reset stops the running game, so it can't write its data onto the new disk. = 「%1」をドライブに入れますか?\n\nドライブ 1:  %2\nドライブ 2:  %3\n\nリセットで動いているゲームを止めるので、ゲームが新しいディスクにデータを書き込むことはありません。
+“%1” doesn't look like a disk of the game in drive 1 (“%2”).\n\nThe running game may write its data (a save) onto it: into the file itself, or for a zip into its working copy in Saves, which would then be used the next time that zip is opened.\n\nPut it in drive %3 without a reset anyway? = 「%1」はドライブ 1 のゲーム (「%2」) のディスクではないようです。\n\n動いているゲームがこのディスクにデータ (セーブ) を書き込むかもしれません: ファイルそのものに、zip なら Saves の作業用コピーに書き込まれ、次にその zip を開いたときにはそちらが使われます。\n\nそれでもリセットせずにドライブ %3 に入れますか?
+M88 can't open “%1”: its name (or its folder's) has characters M88 can't use for a file name here, and there is no short name to use instead. Rename it to open it. = 「%1」を開けません: 名前 (またはフォルダーの名前) に、ここでは M88 がファイル名に使えない文字があり、代わりに使える短い名前もありません。開くには名前を変えてください。
+A drive is working (its lamp is on): the game may be saving.\n\nTry again when the lamp goes off. = ドライブが動作中です (ランプが点いています): ゲームがセーブ中かもしれません。\n\nランプが消えてからもう一度試してください。
+The folder of disk images (.d88, .fdx, .zip, .7z) to list = 一覧にするディスクイメージ (.d88, .fdx, .zip, .7z) のフォルダー
+
+# ---------------------------------------------------------------------------
+# Add-ons
+&Open folder = フォルダーを開く(&O)
+Close = 閉じる
+Add-ons = アドオン
+Put add-ons (*.m88) in this folder, and switch on the ones to use: = アドオン(*.m88)をこのフォルダーに置き、使うものをオンにしてください:
+Add-on = アドオン
+What it is = 内容
+Folder = フォルダー
+State = 状態
+next to M88.exe = M88.exeの隣
+On from the next start = 次の起動時からオン
+Loaded = 読み込み済み
+Loaded (%1) = 読み込み済み(%1)
+Not loaded: %1 missing = 読み込めません: %1がありません
+Not loaded: a DLL it needs is missing = 読み込めません: 必要なDLLがありません
+Not loaded: not a 32-bit DLL = 読み込めません: 32ビットのDLLではありません
+Not loaded: not an M88 add-on = 読み込めません: M88のアドオンではありません
+Not loaded (Windows error %1) = 読み込めません(Windowsエラー%1)
+off from the next start = 次回からオフ
+In use = 使用中
+In use, with Diskdrv.m88 = 使用中(Diskdrv.m88と連動)
+In use / off from the next start = 使用中 / 次の起動時からオフ
+Off: goes with Diskdrv.m88 = オフ(Diskdrv.m88と連動)
+DISKDRV's ROM for N88-BASIC = DISKDRV用のROM(N88-BASIC用)
+DISKDRV's ROM for PC-8001mkII mode = DISKDRV用のROM(PC-8001mkIIモード用)
+Extension ROM = 拡張ROM
+No add-ons yet. Put *.m88 files in the addons folder, then switch them on here. = アドオンはまだありません。*.m88ファイルをaddonsフォルダーに置いてから、ここでオンにしてください。
+A change takes effect the next time M88 starts. = 変更は次のM88-Custom起動時に反映されます。
+DEP off now; on from the next start. = DEPは現在オフです。次の起動時からオンになります。
+DEP off, for %1. = DEPはオフです(%1のため)。
+DEP on now; off from the next start, for %1. = DEPは現在オンです。次の起動時からオフになります(%1のため)。
+Addcom sound unit = Addcomサウンドユニット
+CD-ROM drive (PC-8801MC) = CD-ROMドライブ(PC-8801MC)
+PC files from BASIC (CMD LOAD, CMD SAVE) = BASICからPC上のファイルを読み書き
+DISKDRV for N-BASIC = N-BASIC用のDISKDRV
+JAST SOUND (Recommended) = JAST SOUND(推奨)
+JAST SOUND (old) = JAST SOUND(旧)
+Off: %1 is on = オフ(%1を使用中)
+Kanji ROM drawn with a Windows font = Windowsのフォントで漢字ROMを作成
+Printer output to M88LPT.TXT = プリンター出力をM88LPT.TXTに保存
+HAL sound boards (PCG-8100, GSX-8800...) = HALの音源(PCG-8100、GSX-8800など)
+Drive sounds (built in: not needed) = ドライブの動作音(内蔵済みのため不要)
+
+# ---------------------------------------------------------------------------
+# Screen settings
+Screen settings = 画面設定
+&Monitor: = モニター(&M):
+&Display: = 表示(&D):
+Scan&lines: = 走査線(&L):
+M&ask: = マスク(&A):
+Mask &pitch: = マスクピッチ(&P):
+S&harpness: = シャープさ(&H):
+&Brightness: = 明るさ(&B):
+&Glow: = にじみ(&G):
+B&reathing: = 呼吸(&R):
+&Expand when bright (mid = normal) = 明るいと広がる (中央が通常)(&E)
+&Vignette: = 周辺減光(&V):
+&Corner blur: = 四隅のぼけ(&C):
+Pl&asma levels: = プラズマの階調(&A):
+Dim lit bac&kground = 点灯した背景を暗く(&K)
+R&otation: = 回転(&O):
+&Sample: = サンプル(&S):
+&Fit whole picture = 画面全体を収める(&F)
+Direct (no filter) = そのまま (フィルタなし)
+Analogue RGB CRT = アナログ RGB CRT
+Digital RGB CRT (8 colors) = デジタル RGB CRT (8 色)
+Green monochrome CRT = グリーンモノクロ CRT
+Amber monochrome CRT = アンバーモノクロ CRT
+White monochrome CRT = ホワイトモノクロ CRT
+Plasma (orange) = プラズマ (オレンジ)
+None = なし
+Aperture grille = アパーチャーグリル
+Aperture grille (FD, flat) = アパーチャーグリル (FD、平面)
+Shadow mask = シャドウマスク
+Slot mask = スロットマスク
+15kHz - draw even lines (default) = 15kHz - 偶数ラインを描く (標準)
+15kHz - don't draw even lines = 15kHz - 偶数ラインを描かない
+24kHz - don't draw even lines (default) = 24kHz - 偶数ラインを描かない (標準)
+24kHz - draw even lines = 24kHz - 偶数ラインを描く
+Off = オフ
+Weak = 弱
+Medium = 中
+Normal = 標準
+Strong = 強
+Pixel = ピクセル
+Sharp = くっきり
+Soft = やわらか
+Low = 低
+High = 高
+2 (on/off) = 2 (オン/オフ)
+200 lines (text + graphics) = 200 ライン (テキスト + グラフィック)
+400 lines (text + graphics) = 400 ライン (テキスト + グラフィック)
+White screen = 白い画面
+Black screen = 黒い画面
+
+# ---------------------------------------------------------------------------
+# API server
+API server = API サーバー
+&Enable the API server (listens on 127.0.0.1 only) = API サーバーを使う (127.0.0.1 だけで待ち受け)(&E)
+&Port: = ポート(&P):
+(default 18801) = (標準 18801)
+&Token: = トークン(&T):
+&Show = 表示(&S)
+Optional. If set, every request must send it in the X-Api-Token header. = 省略可。設定すると、すべての要求は X-Api-Token ヘッダーでこれを送る必要があります。
+Status = 状態
+&Apply = 適用(&A)
+Listening on 127.0.0.1:%d\r\nRequests: %u   Connections: %d\r\nLast: %s = 127.0.0.1:%d で待ち受け中\r\n要求: %u   接続: %d\r\n最後: %s
+Not listening: %s = 待ち受けていません: %s
+Not listening = 待ち受けていません
+Disabled = 無効
+Port must be 1 to 65535. = ポートは 1～65535 にしてください。
+
+# ---------------------------------------------------------------------------
+# Record settings
+Record Settings = 録音・録画の設定
+Folder: = フォルダー:
+Browse... = 参照...
+File name prefix: = ファイル名の頭:
++ date and time (e.g. M88_20261126_101530.wav) = + 日付と時刻 (例: M88_20261126_101530.wav)
+Video = 動画
+With screen filter = 画面フィルタあり
+Without filter (x2) = フィルタなし (2 倍)
+Frame rate: = フレームレート:
+Folder to save recordings = 録音・録画を保存するフォルダー
+
+# ---------------------------------------------------------------------------
+# Tools -> Configure. Its pages are Japanese in the program, so here the English is what's shown for each
+Reset Source = 音源をリセット
+Reset Rhythm = リズムをリセット
+Shader presets (*.slangp) = シェーダーのプリセット (*.slangp)
+All files (*.*) = すべてのファイル (*.*)
+settings|Configure = 設定
+settings|Cancel = キャンセル
+settings|&Apply = 適用(&A)
+# CPU
+settings|CPU speed = 速度
+settings|&Clock = 動作周波数(&C)
+settings|S&peed = 倍率(&B)
+settings|&Full speed = 全力駆動(&M)
+settings|&Burst = 速度調整省略(&N)
+settings|Main : sub CPU speed &ratio = 主副 CPU 速度比(&R)
+settings|Auto = 自動
+settings|Compatibility = 互換性
+settings|&Sub CPU always runs = Sub CPU を常に駆動(&S)
+settings|&Wait = ウェイト(&W)
+settings|&M88 timing = M88 互換(&K)
+settings|F&DD wait = FDD ウェイト(&F)
+settings|R&otation = 回転待ち(&D)
+settings|O&verrun = オーバーラン(&O)
+settings|Swap de&lay = 交換待ち(&X)
+settings|Defa&ults = 標準に戻す(&U)
+settings|&Extended RAM = 拡張メモリ(&E)
+settings|Mac&hine = 機種(&T)
+settings|The same as Control -> Machine. Choosing another machine turns the power off and on with OK. = [制御] → [機種]と同じです。別の機種にすると、OKで電源を入れ直します。
+# Screen
+settings|Screen = 画面
+settings|Screen &refresh = 画面更新頻度(&R)
+settings|Use &PCG = PCG を使用(&P)
+settings|&Digital palette mode = ディジタルパレットモード(&D)
+settings|&Lower drawing priority = 描画の優先度を下げる(&L)
+# Other
+settings|Other = その他
+settings|Remember the &window position on exit = 終了時の位置を記憶(&W)
+settings|Ask before r&eset and exit = リセット及び終了の際に確認をとる(&E)
+settings|&Keys don't open menus (Alt is GRPH) = キーによるメニュー起動を抑制(&K)
+settings|Arrow keys act as the &numeric keypad = 方向キーをテンキーに対応(&H)
+settings|Use a &joypad = ジョイパッドを使う(&J)
+settings|&Swap the joypad buttons = ジョイパッドのボタンを入れ替える(&S)
+settings|&F12 is Reset = F12 を Reset とする(&F)
+settings|Name s&creenshot files automatically = スクリーンショットのファイル名を自動生成(&C)
+settings|Compress snapsho&t files = スナップショットファイルを圧縮する(&Z)
+settings|Use the &Apps key for shortcuts instead of Alt = ショートカットに Alt でなくアプリケーションキーを使う(&A)
+settings|Reset when a &disk image is dropped = ディスクイメージをドロップしたらリセットする(&T)
+settings|Save a snapshot on exit and &resume it on start = 起動終了時に自動でスナップショットを復元保存(&R)
+settings|&Use external drive sounds when present = 外部ディスク音がある場合はそちらを使用(&U)
+settings|Use the de&bugger = デバッガーを使用(&D)
+# Sound and volume
+settings|Sound = 音
+settings|Volume = 音量
+settings|Sample &rate = 再生周波数(&M)
+settings|FM sound (&44h) = FM 音源 (&44h)
+settings|OPN (&1) = OPN 相当(&1)
+settings|OPNA (&2) = OPNA 相当(&2)
+settings|None (OPN in V2) = なし(V2時OPN)
+settings|FM sound (A&8h) = FM 音源 (A&8h)
+settings|None = なし
+settings|Sound &buffer = サウンドバッファ(&B)
+settings|Use CMD SIN&G = CMD SIN&G を使う
+settings|&Sound priority = 音の合成を優先(&S)
+settings|&Precise mixing = 高精度合成(&P)
+settings|Play by &WaveOut API = WaveOut API で再生(&W)
+settings|Use DirectSound&Notify = DirectSound&Notify を使う
+settings|&Don't fix sound drift = 音のずれを補正しない(&D)
+# DIP-SW
+settings|Start-up &mode = 起動時のモード(&M)
+settings|Terminal = ターミナル
+settings|Text &width = １行当たりの文字数(&W)
+settings|80 columns = 80 文字
+settings|40 columns = 40 文字
+settings|Text &height = １画面当たりの行数(&H)
+settings|25 lines = 25 行
+settings|20 lines = 20 行
+settings|&S parameter = S パラメータ(&S)
+settings|Enabled = 有効
+settings|Disabled = 無効
+settings|DE&L code received = DELコード受信時(&L)
+settings|Act on it = 処理する
+settings|Ignore it = 無視する
+settings|&Parity check = パリティチェック(&P)
+settings|Parity = パリティあり
+settings|No parity = パリティ無し
+settings|Parity t&ype = パリティ指定(&Q)
+settings|Even = 偶数
+settings|Odd = 奇数
+settings|&Data bits = データビット長(&D)
+settings|8 bits = 8 ビット
+settings|7 bits = 7 ビット
+settings|S&top bits = ストップビット長(&T)
+settings|2 bits = 2 ビット
+settings|1 bit = 1 ビット
+settings|&X parameter = X パラメータ(&X)
+settings|D&uplex = 通信方式(&U)
+settings|Half duplex = 半二重
+settings|Full duplex = 全二重
+settings|&Boot from FDD = FDD より起動(&B)
+settings|Don't boot = 起動しない
+# Environment, shader, ROMEO
+settings|Environment = 環境
+settings|Keyboard = キーボード
+settings|&Japanese 106 keyboard = 日本語 106 キーボード(&J)
+settings|PC-&9801 keyboard = PC-9801 キーボード(&9)
+settings|&English 101 keyboard = 英語 101 キーボード(&E)
+settings|Shader = シェーダー
+settings|RetroArch shader presets (.slangp): the selected one is used = RetroArch のシェーダーのプリセット (.slangp)。選んだものを使う
+settings|(none) = (なし)
+settings|&Add... = 追加(&A)...
+settings|&Remove = 削除(&R)
+settings|Move &up = 上へ(&U)
+settings|Move &down = 下へ(&D)
+settings|Pass 200-line pictures as 640x&400 (24 kHz gaps too) = 200 ラインの絵を 640x400 で渡す (24kHz の空の行も)(&4)
+settings|librashader.dll is loaded (used with Direct3D 11 only) = librashader.dll を読み込みました (Direct3D 11 のときだけ)
+settings|Put librashader.dll (32-bit) next to M88.exe = librashader.dll (32 ビット) を M88.exe の所に置いてください
+settings|&Latency = 発音遅延(&L)
+
+# ---------------------------------------------------------------------------
+# New disk (Japanese in the program too)
+new disk|New disk = 新しいディスクの作成
+new disk|Create = 作成
+new disk|Cancel = ｷｬﾝｾﾙ
+new disk|&Title [up to 16 letters] = タイトル(&T) [半角16文字まで]
+new disk|Type = 種類
+new disk|Disk &BASIC format = Disk BASIC フォーマット(&B)
+
+# ---------------------------------------------------------------------------
+# Messages
+These ROM files are still missing:\n\n    %1\n\nPut them in this preset's folder:\n    %2\nor, for every preset, in:\n    %3\n\nThe power stays off until they're in place. Look for them in your files now (Extra -> Find BIOS Files)? = 次のBIOSファイルがまだありません:\n\n    %1\n\nこの機種のフォルダーに入れてください:\n    %2\nすべての機種で使うなら、こちらに:\n    %3\n\nROM が揃うまで電源はオフのままです。今すぐ手持ちのファイルから探しますか? ([拡張] → [BIOSファイルを探す])
+These ROM files are still missing:\n\n    %1\n\nPut them in:\n    %3\n\nThe power stays off until they're in place. Look for them in your files now (Extra -> Find BIOS Files)? = 次のBIOSファイルがまだありません:\n\n    %1\n\nこちらに入れてください:\n    %3\n\nROM が揃うまで電源はオフのままです。今すぐ手持ちのファイルから探しますか? ([拡張] → [BIOSファイルを探す])
+ROMs missing: %1 = BIOSがありません: %1
+Click here to find them in your files (Extra -> Find BIOS Files) = ここをクリックして手持ちのファイルから探す ([拡張] → [BIOSファイルを探す])
+Some ROMs are missing: %s (Extra -> Find BIOS Files) = 一部の ROM がありません: %s ([拡張] → [BIOSファイルを探す])
+This CD-ROM image can't be read:\n%s = この CD-ROM イメージを読めません:\n%s
+
+# The other way: M88's own Japanese messages, for English
+Quit M88? = M88-Customを終了します
+Reset? = リセットしますか？
+Turn the power off and on again? (The memory is cleared) = 電源を入れ直しますか？ (メモリの中身は消えます)
+The file couldn't be created. = ファイルを作れませんでした。
+The disk image couldn't be created. = ディスクイメージを作れませんでした。
+This disk image is in a drive, so it can't be replaced. = このディスクイメージはドライブに入っているため、置き換えられません。
+Use the extension d88 or fdx. = 拡張子はd88またはfdxを指定して下さい
+Use the extension d88 or fdx = 拡張子はd88またはfdxを指定してして下さい
+Use the extension t88. = 拡張子はt88を指定して下さい
+DiskManager::Unmount failed\nThe disk couldn't be removed. = DiskManger::Unmount failed\nディスクの取り外しに失敗しました.
+Overwrite %s? = %s に上書きしますか？
+Restore from %s? = %s から復元しますか？
+The tape has data on it.\n\n%s\n\nAdd the save to the end of the tape?\n(If you choose Yes, you won't be asked again until this tape is reopened) = テープにはデータがあります。\n\n%s\n\nセーブを、テープの最後に追記しますか？\n(はい を選ぶと、このテープを開き直すまでは確認しません)
+# Extra -> Find BIOS Files (romident.cpp)
+&Find BIOS Files... = BIOSファイルを探す...(&F)
+Find BIOS Files = BIOSファイルを探す
+Add &folder... = フォルダーを追加...(&F)
+Add f&iles... = ファイルを追加...(&I)
+&Stop = 停止(&S)
+&Clear = クリア(&C)
+Files found: = 見つかったファイル:
+OK: M88 reads the right dump.   found: a file found holds it.   stand-in: another model's dump of that ROM.   other: M88 reads another dump.   missing: M88 has none.   optional: not needed with KANJI1.rom.   Blank: the model has no such ROM.   Right-click a file found to use it for a preset. = OK: BIOSの整合性が取れています。   有り: 認識・使用できるBIOSがあります。   代用: 別の機種のBIOSですが別機種でも代用可能。   別物: 別の機種のBIOSです。   無し: BIOSがありません。   任意: KANJI1.romがあれば不要です。   空欄: その機種に存在しないBIOSです。   見つかったファイルを右クリックすると、機種に割り当てらます。
+ROM cell|OK = OK
+ROM cell|found = 有り
+ROM cell|other = 別物
+ROM cell|missing = 無し
+ROM = ROM
+File = ファイル
+Size = サイズ
+CRC32 = CRC32
+Models = 機種
+Note = 備考
+All files = すべてのファイル
+ROMs and archives = BIOSとアーカイブ
+M88 has none. = M88-Customにはありません。
+for = 対象:
+not a known dump = 既知のdumpではありません
+M88 reads %1 (CRC %2, %3). = M88-Customは %1 を読み込んでます。 (CRC %2、%3)。
+ROM cell|in use = 使用中
+M88 reads %1. = M88-Customは%1を読み込んでいます。
+M88 has none (optional: no preset needs it). = M88-Customにはありません(任意: どの機種でも必須ではありません)。
+in use: an optional ROM M88 reads, for the PC-8001mkII SR's modes (no PC-8801 needs it). = 使用中: M88-Customが読み込むPC-8001mkII SRモード用の任意のBIOSです(PC-8801の機種には必要ありません)。
+There are BIOS files next to M88.exe (%1). M88-Custom keeps them in the bios folder, each preset's own in a folder of its own. = M88.exeと同じフォルダー(%1)にBIOSファイルがあります。M88-Customではbiosフォルダーの中の機種毎のフォルダーに置きます。
+There are BIOS files in %1, outside the bios folder. M88-Custom keeps them in the bios folder, each preset's own in a folder of its own. = biosフォルダーの外(%1)にBIOSファイルがあります。M88-Customではbiosフォルダーの中の機種毎のフォルダーに置きます。
+They would move here: = 移動先:
+These preset folders would move into bios: = 次の機種フォルダーをbiosフォルダーに移動します:
+bios (shared) = bios(共有)
+(as %1) = (%1として)
+These stay: the same file is there already. = 移動しません(同じファイルが既にあります):
+These stay: a different file of that name is there. = 移動しません(同じ名前の別のファイルがあります):
+These stay: PC88.rom and separate files don't go together in one folder (M88 would read only PC88.rom). = 移動しません(PC88.romと個別のファイルは同じフォルダーに置けません。PC88.romだけが読み込まれます):
+These stay: PC-88VA files, which M88 doesn't use. = 移動しません(M88では使わないPC-88VAのファイルです):
+These stay: they couldn't be read or moved (in use?). = 移動しません(読み込みまたは移動ができません。使用中の可能性があります):
+Every preset borrows these files now. After the move, a preset with no BIOS files of its own won't start until it gets some (Find BIOS Files shows which). = 今はすべての機種がこれらのファイルを共有しています。移動後、専用のBIOSファイルがない機種は、BIOSファイルを用意するまで起動できません([BIOSファイルを探す]で確認できます)。
+Some files in the bios folder (%1) aren't a PC-8801's own BIOS. M88-Custom keeps them apart: add-on files in addons, the pseudo BIOS in bios\\PBIOS. = biosフォルダー(%1)に、PC-8801本来のBIOSではないファイルがあります。M88-Customではこれらを分けて置きます(アドオン用のファイルはaddons、擬似BIOSはbios\\PBIOS)。
+Files in addons are used only with their add-on switched on (Extra -> Add-ons). = addonsのファイルは、対応するアドオンをオンにした時だけ使われます([拡張] → [アドオン])。
+Nothing is overwritten. Move them now? = 既にあるファイルは上書きしません。今すぐ移動しますか?
+These couldn't be moved (in use?) and stay where they were:%1 = 次のファイルは移動できませんでした(使用中の可能性があります):%1
+Found in %1. = 見つかった場所: %1
+not a known dump; its parts: = 既知のdumpではありません。各部分:
+%1 followed by FFh to %2 bytes = %1 の後ろを FFh で %2 バイトまで埋めたもの
+not a known dump; by its size: %1 = 既知のdumpではありません。サイズからの推測: %1
+at %1 = 位置 %1
+%1 files looked at, %2 with known ROMs, %3 unknown. = %1 個のファイルを調べました。既知のBIOS: %2 個、不明: %3 個。
+Reading: = 読み込み中:
+Add a folder or files to look for ROMs in (zip and 7z archives are read too), or drop them here. = BIOSを探すフォルダーかファイルを追加するか、ここにドラッグ＆ドロップしてください (zipと7zのアーカイブ内もスキャンします)。
+%1 couldn't be read (the last: %2). = %1 個を読めませんでした (最後: %2)。
+The folder to look for ROMs in (its subfolders, zip and 7z archives too) = BIOSを探すフォルダー (サブフォルダー、zipと7zのアーカイブ内もスキャンします)
+Click a cell to see which file it is. = セルをクリックすると、どのファイルかを表示します。
+Look for them in your files now (Extra -> Find BIOS Files)? = 今すぐ手持ちのファイルから探しますか? ([拡張] → [BIOSファイルを探す])
+I&nstall... = インストール...(&N)
+No ROM found is missing from a preset's folder. = 見つかったBIOSは、どれもすでに該当する機種のフォルダーにあります。
+Copy these ROMs into the presets' folders in\n    %1\n\n = 次のBIOSを機種毎のフォルダーにコピーします:\n    %1\n\n
+replaces %1 (kept as .old) = %1 を置き換えます (元のファイルは .old として残します)
+A file that is replaced is renamed to .old, not deleted. = 置き換えるファイルは削除せず、名前を .old に変えて残します。
+The files found stay where they are: they are copied, not moved. = 見つかったファイルはそのまま残ります (移動ではなくコピーです)。
+ROM files copied: %1 (preset folders: %2). = コピーしたBIOSファイル: %1 個 (機種のフォルダー: %2 個)。
+These couldn't be written: = 次のファイルを書き込めませんでした:
+New ROMs are in the running preset's folder. Read them now? The machine is power-cycled (memory is cleared). = 実行中の機種のフォルダーに新しいBIOSが入りました。今すぐ読み込みますか? 電源を入れ直します (メモリの内容は消えます)。
+&Boot test = 起動テスト(&B)
+Boot test = 起動テスト
+ROM cell|boots = 起動
+ROM cell|fails = 失敗
+ROM cell|no start = 起動不可
+ROM cell|incomplete = 不足あり
+M88 doesn't start without N88-BASIC and a text font (KANJI1.rom or FONT.rom). Missing: = M88-CustomはN88-BASICと文字フォント(KANJI1.romかFONT.rom)がないと起動しません。足りないもの:
+BASIC starts, but these are missing: = BASICは起動しますが、次のものが足りません:
+ROM cell|stand-in = 代用
+ROM cell|optional = 任意
+Fill &gaps with stand-ins = 足りないBIOSを代用で補う(&G)
+Stand-in: the %1 dump, found in %2. = 代用: %1 のdump (見つかった場所: %2)。
+It's another model's dump of this ROM, standing in. = 別の機種と同じBIOSで代用します。
+Optional: KANJI1.rom has the text font. = 任意: 文字フォントはKANJI1.romにあります。
+Stand-ins left out for %1: the boot test doesn't pass with them. = %1 では代用をコピーしません: 代用では起動テストに合格しません。
+also %1, taken from PC88.rom, so that M88 reads the new files = M88-Customが読み込めるように、%1もPC88.romから取り出して書き込みます
+Use for a preset = 機種を選んで使う
+As %1 = %1 として
+(not a size a PC-8801 ROM comes in) = (PC-8801用のBIOSとのサイズ不一致)
+%1 couldn't be read. = %1 を読めませんでした。
+Boot test of %1 with this file as %2: = このファイルを %2 として %1 を起動テスト:
+Copy it into %1 as %2? A file it replaces is kept as .old. = %1 に %2 としてコピーしますか? 置き換えるファイルは .old として残します。
+The preset may not work with it. Install it anyway, into %1 as %2? A file it replaces is kept as .old. = この機種はこのファイルでは動かないかもしれません。それでも %1 に %2 としてインストールしますか? 置き換えるファイルは .old として残します。
+
+# ---------------------------------------------------------------------------
+# Extra -> Welcome (welcome.cpp): shown on the first start
+W&elcome... = ようこそ...(&E)
+FA&Q = FAQ(&Q)
+About this FAQ = はじめに
+Search = 検索
+Nothing found. Try another word, or clear the box to see the topics. = 見つかりませんでした。別の言葉で試すか、検索欄を空にすると項目の一覧に戻ります。
+Welcome to M88-Custom = M88-Custom へようこそ
+&Find my BIOS files... = BIOSファイルを探す...(&F)
+&Open the bios folder = bios フォルダーを開く(&O)
+M88-Custom needs the ROMs (BIOS) of a PC-8801. Unlike other M88 versions, it keeps them per machine preset, in folders under bios next to M88.exe: = M88-Customを使用するにはPC-8801（実機）から吸いだしたBIOSのROMファイルが必要になります。 他のM88エミュと違い、BIOSは機種毎に、M88.exeが置かれている階層のbiosフォルダーに置きます:
+shared: every preset falls back to it = 共通: どの機種でも共通で使えるBIOSはここから読みます
+the FH's own ROMs = FH専用のBIOSの収納フォルダー
+a folder for each of the 14 presets = 他の14機種毎のフォルダー
+No ROMs found yet. M88-Custom starts with the power off until they're in place. = BIOSが見つかりません。 起動に最低限必要なBIOSが揃うまで、M88-Customは電源オフの状態に戻ります。
+Ready: %1 = 準備完了: %1
+Start, but another model's BASIC or ROMs missing: %1 = 起動するが、別の機種のBASIC用のROMか、足りないBIOSがあります: %1
+No ROMs: %1 = BIOS 無し: %1
+one model = １機種
+Your ROMs are next to M88.exe (%1), where other M88 versions keep them, so every preset runs the BASIC of %2. Find my BIOS files sorts them into a folder for each preset. = BIOSが他のM88と同じくM88.exeと同じフォルダー(%1)にあるので、どの機種も%2のBASICで作動します。[BIOSファイルを探す]で機種毎のフォルダーに振り分けられます。
+Your ROMs are all in the shared bios folder (%1), so every preset runs the BASIC of %2. Find my BIOS files sorts them into the presets' folders. = BIOSが共通のbiosフォルダー(%1)にあるので、どの機種も%2のBASICで作動します。[BIOSファイルを探す]で機種毎のフォルダーに振り分けられます。
+Looks through your folders, zip and 7z files, knows the ROMs by their contents, and copies each into the right preset's folder. Nothing is moved. = フォルダーやzip・7z内のファイルを調べ、中身からBIOSを見分けて、該当する機種のフォルダーにコピーします。元のファイルは移動しません。
+To put them in by hand: a model's own ROMs in its folder, a set for every model in bios itself. = 手動で行う場合: 機種専用のBIOSはそれぞれ機種に合ったフォルダーに、全機種共通のKANJI1.romはbiosフォルダーの親の階層に置いても構いません。
+Optional, in folders next to M88.exe: the Sound Board II rhythm samples (2608_*.wav) in SBIIwav, the drive sounds (headup.wav, headdown.wav, seek.wav) in fddsound. = 任意でSBIIwavフォルダーに:サウンドボードIIのリズム音源のサンプル(2608_*.wav)とfddsoundに、ドライブの音 (headup.wav, headdown.wav, seek.wav)を入れてください。
+M88-Custom is a custom version of M88: don't share its folder, M88.ini or snapshots with other M88 versions (M88, M88 kai, M88gn...), and keep backups of your disk images and saves. Extra -> Welcome shows this again. = M88-CustomはM88の派生版です。フォルダーの構造・M88.iniの設定ファイル・スナップショットや他のM88(M88、M88改、M88gnなど)と互換性が無いため使用しないでください。ディスクイメージやセーブはバックアップを取っておいてください。[拡張] → [ようこそ]からこの画面が再度参照できます。
