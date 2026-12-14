@@ -852,7 +852,7 @@ port 40h. E8BEh counts the runs. E8BFh is AAh when a run has finished. At 4 MHz 
 figures. At 8 MHz main RAM waits too, so the figures are relative to it (information). The FH figures are the
 measurements behind the MiSTer PC88 core (PRs #91, #189, #225, #258).
 
-Found and changed in M88 (`memory.cpp`, `crtc.cpp`; the user's choice): M88's wait table (the same in M88 kai) gave
+Found and changed in M88 (`memory.cpp`, `crtc.cpp`): M88's wait table (the same in M88 kai) gave
 0.0/1.0 for F000h-FFFFh whatever 32h bit 4 said, and 1.0/2.0 for the graphics memory, also with the graphics display
 off. In V2 mode the waits now follow the FH measurements: at 4 MHz only the graphics memory waits, while the screen is
 drawn, 1 and 2 on alternate character rows (the CRTC reports each row on a new bus port); at 8 MHz every access 1, the

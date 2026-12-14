@@ -6,7 +6,7 @@
 # All-in-one PC88.rom: N88 at 0, N80 0x16000-0x1BFFF then 0x8000-0x9FFF, N88_0-3 at 0xC000,
 # DISK at 0x14000 (2 KB, or 8 KB); its parts are matched one by one as well.
 # Sources: BIOSCheck2 (MAME-verified sets), the model folders of M88-Custom's bios, and a scan of
-# the user's collection (2026-12-11).
+# known dumps (2026-12-11).
 
 32768	ffd68be0	3518193b8207bdebf22c1380c2db8c554baff329	N88.rom	8801	
 32768	f35169eb	ef1f067f819781d9fb2713836d195866f0f81501	N88.rom	mkII	

@@ -59,6 +59,7 @@ Open a game straight from a zip file, swap disks with a click, and see what the 
 
 1. Unzip M88-Custom into a folder of its own. Don't use Program Files, or the folder of another M88.
 2. Start M88.exe. The welcome window shows which machines are ready.
+   Windows may show "Windows protected your PC" the first time, because the program isn't signed. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 3. Choose **Extra -> Find BIOS Files...** and point it at your BIOS files.
 4. Drop a disk image or zip file on the window.
 
